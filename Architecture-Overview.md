@@ -1,3 +1,4 @@
+```
 project-root/
 │
 ├── assets/
@@ -16,3 +17,4 @@ project-root/
 │
 ├── docs/
 └── scripts/
+```
