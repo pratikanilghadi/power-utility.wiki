@@ -1,8 +1,8 @@
-# Linux PowerTool Utility
+# Linux PowerUtility
 
 A lightweight productivity utility for Linux written in Rust.
 
-This project aims to replicate core features of Microsoft PowerToys on Windows, 
+This project aims to replicate core features of Microsoft "PowerToys" on Windows, 
 including quick access tools such as a colour picker, calculator, fast local search, 
 and integrated web search.
 
